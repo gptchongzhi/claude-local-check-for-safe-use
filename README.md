@@ -4,7 +4,7 @@
 
 ## 如何使用
 
-1. 从 [v1.1.0 发布页](https://github.com/l2461090/claude-local-check-for-safe-use/releases/tag/v1.1.0) 下载 `claude-local-check-v1.1.0.zip`。
+1. 从 [v1.1.0 发布页](https://github.com/gptchongzhi/claude-local-check-for-safe-use/releases/tag/v1.1.0) 下载 `claude-local-check-v1.1.0.zip`。
 2. 解压完整文件夹。需要 **Python 3.8+** 和现代桌面浏览器，无需 API Key、账号、Node.js 或第三方 Python 包。
 3. 按系统运行启动文件：
 
@@ -128,6 +128,6 @@ python3 tests/test_launcher.py
 
 ## 作者与许可
 
-作者与维护者：[l2461090](https://github.com/l2461090)。
+作者：[l2461090](https://github.com/l2461090)。本仓库维护账号：[gptchongzhi](https://github.com/gptchongzhi)。
 
 Copyright (c) 2026 l2461090。采用 [MIT 许可](LICENSE)。
